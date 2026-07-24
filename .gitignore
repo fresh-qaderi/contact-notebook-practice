@@ -1,0 +1,12 @@
+.idea/
+__pycache__/
+*.pyc
+
+tamrin*.py
+test_notebook.py
+module_notebook.py
+app_notebook.py
+notebook_view_copy.py
+test_2_note.py
+tamriin_generator.py
+module_notebook.py
